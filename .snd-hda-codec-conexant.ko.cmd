@@ -1,0 +1,1 @@
+savedcmd_snd-hda-codec-conexant.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1 --force-group-allocation  -T /usr/lib/modules/7.3.6-zen1-2-zen/build/scripts/module.lds -o snd-hda-codec-conexant.ko snd-hda-codec-conexant.o snd-hda-codec-conexant.mod.o .module-common.o
